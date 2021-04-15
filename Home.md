@@ -1,1 +1,24 @@
-Welcome to the designissue wiki!
+* <a href="http://www.creativeapplications.net/">Creative Applications</a>
+* <a href="http://thecreatorsproject.com/">Creators Project</a>
+* <a href="http://rhizome.org/">Rhizome</a>
+* <a href="http://www.neural.it/">Neural.it</a>
+* <a href="https://www.itsnicethat.com/">It's Nice That</a>
+* <a href="http://www.notcot.com/">Notcot</a>
+* <a href="http://www.we-make-money-not-art.com/">We Make Money Not Art</a>
+* <a href="http://www.thisiscolossal.com/">This is Colossal</a>
+* <a href="http://dataphys.org/list/">dataphys.org</a>
+* <a href="http://www.dataisnature.com/">Data Is Nature</a>
+* <a href="http://flowingdata.com/">Flowing Data</a>
+* <a href="http://www.visualcomplexity.com/vc/">Visual Complexity</a>
+* <a href="https://experiments.withgoogle.com/">Experiments with Google</a>
+* <a href="https://www.instagram.com/new_media_art/">New Media Art (@new_media_art)</a>
+* <a href="http://www.youtube.com/user/MediaArtTube">Media Art Tube</a>
+* <a href="https://vimeo.com/eyeofestival/videos">Vimeo: Eyeo Festival</a>
+* <a href="http://libcinder.org/gallery/">Cinder Gallery</a>
+* <a href="http://www.processing.org/exhibition/">Processing Exhibition</a>
+* <a href="http://vimeo.com/tag:openframeworks">Vimeo: openFrameworks</a>
+* <a href="http://vimeo.com/tag:processing">Vimeo: Processing</a>
+* <a href="http://openprocessing.org/">OpenProcessing</a>
+* <a href="https://d3js.org/">D3.js</a>
+* <a href="https://www.pixijs.com/gallery">Gallery - PixiJS</a>
+* <a href="https://threejs.org/">Three.js</a>
